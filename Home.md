@@ -19,150 +19,150 @@ World - world-related
 Misc - various utility modules
 
 ### Combat
-* Aimbot
+* [Aimbot](../Aimbot)
 
-* AntiKnockback
+* [AntiKnockback](../AntiKnockback)
 
-* AutoCrystal
+* [AutoCrystal](../AutoCrystal)
 
-* AutoLog
+* [AutoLog](../AutoLog)
 
-* AutoTotem (WIP)
+* [AutoTotem](../AutoTotem) (WIP)
 
 ### Player
 
-* AntiAFK
+* [AntiAFK](../AntiAFK)
 
-* AntiFire
+* [AntiFire](../AntiFire)
 
-* AntiHeldItemChange
+* [AntiHeldItemChange](../AntiHeldItemChange)
 
-* AntiHurtcam
+* [AntiHurtcam](../AntiHurtcam)
 
-* AntiLevitation
+* [AntiLevitation](../AntiLevitation)
 
-* AntiOverlay
+* [AntiOverlay](../AntiOverlay)
 
-* AutoBucket
+* [AutoBucket](../AutoBucket)
 
-* AutoEat
+* [AutoEat](../AutoEat)
 
-* AutoFish
+* [AutoFish](../AutoFish)
 
-* AutoKey
+* [AutoKey](../AutoKey)
 
-* AutoProjectile
+* [AutoProjectile](../AutoProjectile)
 
-* AutoRespawn
+* [AutoRespawn](../AutoRespawn)
 
-* AutoSprint
+* [AutoSprint](../AutoSprint)
 
-* AutoWalk
+* [AutoWalk](../AutoWalk)
 
-* BedMode
+* [BedMode](../BedMode)
 
-* ElytraFlight
+* [ElytraFlight](../ElytraFlight)
 
-* FastBreak
+* [FastBreak](../FastBreak)
 
-* FastPlace
+* [FastPlace](../FastPlace)
 
-* Fly
+* [Fly](../Fly)
 
-* Freecam
+* [Freecam](../Freecam)
 
-* HorseJump
+* [HorseJump](../HorseJump)
 
-* HorseStats
+* [HorseStats](../HorseStats)
 
-* Jesus
+* [Jesus](../Jesus)
 
-* Noclip
+* [Noclip](../Noclip)
 
-* NoFall
+* [NoFall](../NoFall)
 
-* NoRotate
+* [NoRotate](../NoRotate)
 
-* NoSlowDown
+* [NoSlowDown](../NoSlowDown)
 
-* PortalGui
+* [PortalGui](../PortalGui)
 
-* SafeWalk
+* [SafeWalk](../SafeWalk)
 
-* Step
+* [Step](../Step)
 
-* YawLock
+* [YawLock](../YawLock)
 
 ### Render
 
-* AntiBats
+* [AntiBats](../AntiBats)
 
-* AntiPotionEffects
+* [AntiPotionEffects](../AntiPotionEffects)
 
-* Chams
+* [Chams](../Chams)
 
-* Compass
+* [Compass](../Compass)
 
-* ESP
+* [ESP](../ESP)
 
-* LogoutSpot
+* [LogoutSpot](../LogoutSpot)
 
-* Markers
+* [Markers](../Markers)
 
-* NoCaveCulling
+* [NoCaveCulling](../NoCaveCulling)
 
-* NoSkylightUpdates
+* [NoSkylightUpdates](../NoSkylightUpdates)
 
-* SpawnerESP
+* [SpawnerESP](../SpawnerESP)
 
-* StorageESP
+* [StorageESP](../StorageESP)
 
-* Tracers
+* [Tracers](../Tracers)
 
-* Trajectory
+* [Trajectory](../Trajectory)
 
-* WaifuESP
+* [WaifuESP](../WaifuESP)
 
 ### World
 
-* AntiFog
+* [AntiFog](../AntiFog)
 
-* FullBright
+* [FullBright](../FullBright)
 
-* NoWeather
+* [NoWeather](../NoWeather)
 
-* Xray
+* [Xray](../Xray)
 
 ### Misc
 
-* AutoReconnect
+* [AutoReconnect](../AutoReconnect)
 
-* AutoReply
+* [AutoReply](../AutoReply)
 
-* BoatFly
+* [BoatFly](../BoatFly)
 
-* BookBot
+* [BookBot](../BookBot)
 
-* ChatBot
+* [ChatBot](../ChatBot)
 
-* ExtraTab
+* [ExtraTab](../ExtraTab)
 
-* FancyChat
+* [FancyChat](../FancyChat)
 
-* GuiMove
+* [GuiMove](../GuiMove)
 
-* JoinMessage
+* [JoinMessage](../JoinMessage)
 
-* MapDownloader
+* [MapDownloader](../MapDownloader)
 
-* MapMod
+* [MapMod](../MapMod)
 
-* PacketLogger
+* [PacketLogger](../PacketLogger)
 
-* PayloadLogger
+* [PayloadLogger](../PayloadLogger)
 
-* PayloadSpoofer
+* [PayloadSpoofer](../PayloadSpoofer)
 
-* SignText
+* [SignText](../SignText)
 
-* Timer
+* [Timer](../Timer)
