@@ -5,6 +5,12 @@ ForgeHax is a free, open-sourced cheat client that runs as a Forge mod. It featu
 
 ***
 
+The wiki needs contributors! Most of the pages are not written yet.
+
+Render is complete except for Markers
+
+***
+
 
 There're 5 categories for modules:
 
