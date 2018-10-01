@@ -25,150 +25,150 @@ World - world-related
 Misc - various utility modules
 
 ### Combat
-* [Aimbot](../Aimbot)
+* [Aimbot](./Aimbot)
 
-* [AntiKnockback](../AntiKnockback)
+* [AntiKnockback](./AntiKnockback)
 
-* [AutoCrystal](../AutoCrystal)
+* [AutoCrystal](./AutoCrystal)
 
-* [AutoLog](../AutoLog)
+* [AutoLog](./AutoLog)
 
-* [AutoTotem](../AutoTotem) (WIP)
+* [AutoTotem](./AutoTotem) (WIP)
 
 ### Player
 
-* [AntiAFK](../AntiAFK)
+* [AntiAFK](./AntiAFK)
 
-* [AntiFire](../AntiFire)
+* [AntiFire](./AntiFire)
 
-* [AntiHeldItemChange](../AntiHeldItemChange)
+* [AntiHeldItemChange](./AntiHeldItemChange)
 
-* [AntiHurtcam](../AntiHurtcam)
+* [AntiHurtcam](./AntiHurtcam)
 
-* [AntiLevitation](../AntiLevitation)
+* [AntiLevitation](./AntiLevitation)
 
-* [AntiOverlay](../AntiOverlay)
+* [AntiOverlay](./AntiOverlay)
 
-* [AutoBucket](../AutoBucket)
+* [AutoBucket](./AutoBucket)
 
-* [AutoEat](../AutoEat)
+* [AutoEat](./AutoEat)
 
-* [AutoFish](../AutoFish)
+* [AutoFish](./AutoFish)
 
-* [AutoKey](../AutoKey)
+* [AutoKey](./AutoKey)
 
-* [AutoProjectile](../AutoProjectile)
+* [AutoProjectile](./AutoProjectile)
 
-* [AutoRespawn](../AutoRespawn)
+* [AutoRespawn](./AutoRespawn)
 
-* [AutoSprint](../AutoSprint)
+* [AutoSprint](./AutoSprint)
 
-* [AutoWalk](../AutoWalk)
+* [AutoWalk](./AutoWalk)
 
-* [BedMode](../BedMode)
+* [BedMode](./BedMode)
 
-* [ElytraFlight](../ElytraFlight)
+* [ElytraFlight](./ElytraFlight)
 
-* [FastBreak](../FastBreak)
+* [FastBreak](./FastBreak)
 
-* [FastPlace](../FastPlace)
+* [FastPlace](./FastPlace)
 
-* [Fly](../Fly)
+* [Fly](./Fly)
 
-* [Freecam](../Freecam)
+* [Freecam](./Freecam)
 
-* [HorseJump](../HorseJump)
+* [HorseJump](./HorseJump)
 
-* [HorseStats](../HorseStats)
+* [HorseStats](./HorseStats)
 
-* [Jesus](../Jesus)
+* [Jesus](./Jesus)
 
-* [Noclip](../Noclip)
+* [Noclip](./Noclip)
 
-* [NoFall](../NoFall)
+* [NoFall](./NoFall)
 
-* [NoRotate](../NoRotate)
+* [NoRotate](./NoRotate)
 
-* [NoSlowDown](../NoSlowDown)
+* [NoSlowDown](./NoSlowDown)
 
-* [PortalGui](../PortalGui)
+* [PortalGui](./PortalGui)
 
-* [SafeWalk](../SafeWalk)
+* [SafeWalk](./SafeWalk)
 
-* [Step](../Step)
+* [Step](./Step)
 
-* [YawLock](../YawLock)
+* [YawLock](./YawLock)
 
 ### Render
 
-* [AntiBats](../AntiBats)
+* [AntiBats](./AntiBats)
 
-* [AntiPotionEffects](../AntiPotionEffects)
+* [AntiPotionEffects](./AntiPotionEffects)
 
-* [Chams](../Chams)
+* [Chams](./Chams)
 
-* [Compass](../Compass)
+* [Compass](./Compass)
 
-* [ESP](../ESP)
+* [ESP](./ESP)
 
-* [LogoutSpot](../LogoutSpot)
+* [LogoutSpot](./LogoutSpot)
 
-* [Markers](../Markers)
+* [Markers](./Markers)
 
-* [NoCaveCulling](../NoCaveCulling)
+* [NoCaveCulling](./NoCaveCulling)
 
-* [NoSkylightUpdates](../NoSkylightUpdates)
+* [NoSkylightUpdates](./NoSkylightUpdates)
 
-* [SpawnerESP](../SpawnerESP)
+* [SpawnerESP](./SpawnerESP)
 
-* [StorageESP](../StorageESP)
+* [StorageESP](./StorageESP)
 
-* [Tracers](../Tracers)
+* [Tracers](./Tracers)
 
-* [Trajectory](../Trajectory)
+* [Trajectory](./Trajectory)
 
-* [WaifuESP](../WaifuESP)
+* [WaifuESP](./WaifuESP)
 
 ### World
 
-* [AntiFog](../AntiFog)
+* [AntiFog](./AntiFog)
 
-* [FullBright](../FullBright)
+* [FullBright](./FullBright)
 
-* [NoWeather](../NoWeather)
+* [NoWeather](./NoWeather)
 
-* [Xray](../Xray)
+* [Xray](./Xray)
 
 ### Misc
 
-* [AutoReconnect](../AutoReconnect)
+* [AutoReconnect](./AutoReconnect)
 
-* [AutoReply](../AutoReply)
+* [AutoReply](./AutoReply)
 
-* [BoatFly](../BoatFly)
+* [BoatFly](./BoatFly)
 
-* [BookBot](../BookBot)
+* [BookBot](./BookBot)
 
-* [ChatBot](../ChatBot)
+* [ChatBot](./ChatBot)
 
-* [ExtraTab](../ExtraTab)
+* [ExtraTab](./ExtraTab)
 
-* [FancyChat](../FancyChat)
+* [FancyChat](./FancyChat)
 
-* [GuiMove](../GuiMove)
+* [GuiMove](./GuiMove)
 
-* [JoinMessage](../JoinMessage)
+* [JoinMessage](./JoinMessage)
 
-* [MapDownloader](../MapDownloader)
+* [MapDownloader](./MapDownloader)
 
-* [MapMod](../MapMod)
+* [MapMod](./MapMod)
 
-* [PacketLogger](../PacketLogger)
+* [PacketLogger](./PacketLogger)
 
-* [PayloadLogger](../PayloadLogger)
+* [PayloadLogger](./PayloadLogger)
 
-* [PayloadSpoofer](../PayloadSpoofer)
+* [PayloadSpoofer](./PayloadSpoofer)
 
-* [SignText](../SignText)
+* [SignText](./SignText)
 
-* [Timer](../Timer)
+* [Timer](./Timer)
