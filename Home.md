@@ -24,6 +24,10 @@ World - world-related
 
 Misc - various utility modules
 
+### Uncategorized
+* [Macros](./Macros)
+
+
 ### Combat
 * [Aimbot](./Aimbot)
 
@@ -33,7 +37,7 @@ Misc - various utility modules
 
 * [AutoLog](./AutoLog)
 
-* [AutoTotem](./AutoTotem) (WIP)
+* [AutoTotem](./AutoTotem)
 
 ### Player
 
@@ -57,6 +61,12 @@ Misc - various utility modules
 
 * [AutoKey](./AutoKey)
 
+* [AutoMine](./AutoMine)
+
+* [AutoPlace](./AutoPlace)
+
+* [AutoPitch](./AutoPitch)
+
 * [AutoProjectile](./AutoProjectile)
 
 * [AutoRespawn](./AutoRespawn)
@@ -68,6 +78,8 @@ Misc - various utility modules
 * [BedMode](./BedMode)
 
 * [ElytraFlight](./ElytraFlight)
+
+* [ExtraInventory](./ExtraInventory)
 
 * [FastBreak](./FastBreak)
 
@@ -92,6 +104,8 @@ Misc - various utility modules
 * [NoSlowDown](./NoSlowDown)
 
 * [PortalGui](./PortalGui)
+
+* [Scaffold](./Scaffold)
 
 * [SafeWalk](./SafeWalk)
 
@@ -118,6 +132,8 @@ Misc - various utility modules
 * [NoCaveCulling](./NoCaveCulling)
 
 * [NoSkylightUpdates](./NoSkylightUpdates)
+
+* [ShulkerViewer](./ShulkerViewer)
 
 * [SpawnerESP](./SpawnerESP)
 
@@ -151,9 +167,13 @@ Misc - various utility modules
 
 * [ChatBot](./ChatBot)
 
+* [ChunkLogger](./ChunkLogger)
+
 * [ExtraTab](./ExtraTab)
 
 * [FancyChat](./FancyChat)
+
+* [FPS Lock](./FPSLock)
 
 * [GuiMove](./GuiMove)
 
@@ -170,5 +190,7 @@ Misc - various utility modules
 * [PayloadSpoofer](./PayloadSpoofer)
 
 * [SignText](./SignText)
+
+* [StopEntityUpdates](./StopEntityUpdates)
 
 * [Timer](./Timer)
