@@ -8,7 +8,7 @@ Default path: `%appdata%/.minecraft/forgehax/` (in path of your Minecraft folder
 
 `.bookbot prettify <0/1>` - Enables whole word wrapping. Can cause book size to increase dramatically. Default: 1
 
-`.bookbot sleep <ms>` - Sleep time in ms. Increase, if you have problems on servers. Default: 10
+`.bookbot sleep <ms>` - Sleep time in ms. Increase, if you have problems on servers. Default: 300
 
 `.bookbot file <string>` - custom file name to read from/save to. Must be a .txt or .book file
 
@@ -16,7 +16,7 @@ Default path: `%appdata%/.minecraft/forgehax/` (in path of your Minecraft folder
 
 `.bookbot save` - save currently selected book's contents to text file
 
-`.bookbot load` - load given file into memory
+`.bookbot load` - load file specified in `name` into memory
 
 `.bookbot start [page]` - Start writing a book. Optionally, you can tell to skip [number of pages] of the input file
 
