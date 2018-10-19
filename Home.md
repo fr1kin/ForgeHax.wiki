@@ -59,19 +59,23 @@ Misc - various utility modules
 
 * [AutoFish](./AutoFish)
 
+* [AutoHotbarReplenish](./AutoHotbarReplenish)
+
 * [AutoKey](./AutoKey)
 
 * [AutoMine](./AutoMine)
 
-* [AutoPlace](./AutoPlace)
-
 * [AutoPitch](./AutoPitch)
+
+* [AutoPlace](./AutoPlace)
 
 * [AutoProjectile](./AutoProjectile)
 
 * [AutoRespawn](./AutoRespawn)
 
 * [AutoSprint](./AutoSprint)
+
+* [AutoTool](./AutoTool)
 
 * [AutoWalk](./AutoWalk)
 
@@ -102,6 +106,8 @@ Misc - various utility modules
 * [NoRotate](./NoRotate)
 
 * [NoSlowDown](./NoSlowDown)
+
+* [Nuker](./Nuker)
 
 * [PortalGui](./PortalGui)
 
