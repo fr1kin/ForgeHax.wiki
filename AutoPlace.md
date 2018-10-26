@@ -1,7 +1,8 @@
 Player > **AutoPlace** allows you to automatically and selectively place blocks around you if they match the placement criteria.
 
-`.autoplace enabled <0/1>`
+_It's a very powerful mod and can save you a lot of time!_
 
+`.autoplace enabled <0/1>`
 
 `.autoplace sides ...` - Sides to place the blocks on
 
