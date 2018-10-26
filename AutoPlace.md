@@ -2,6 +2,8 @@ Player > **AutoPlace** allows you to automatically and selectively place blocks 
 
 _It's a very powerful mod and can save you a lot of time!_
 
+_You may find [Schematica](https://minecraft.curseforge.com/projects/schematica) interesting, it's "Printer" is an autobuilder and breaker, but it's not really anti-cheat-proof._
+
 `.autoplace enabled <0/1>`
 
 `.autoplace sides ...` - Sides to place the blocks on
