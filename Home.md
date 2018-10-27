@@ -63,6 +63,8 @@ Misc - various utility modules
 
 * [AutoKey](./AutoKey)
 
+* [AutoMend](./AutoMend)
+
 * [AutoMine](./AutoMine)
 
 * [AutoPitch](./AutoPitch)
@@ -130,6 +132,8 @@ Misc - various utility modules
 * [Compass](./Compass)
 
 * [ESP](./ESP)
+
+* [ItemESP](./ItemESP)
 
 * [LogoutSpot](./LogoutSpot)
 
