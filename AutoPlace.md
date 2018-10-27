@@ -47,6 +47,8 @@ If no side was specified, the default will be used: `UP`
 
 ### How to use
 
+In simple terms, AutoPlace operates upon 2 conditions. Which trigger/target blocks, which side? If both fulfill, place the selected block (at the allowed side).
+
 The first time you enable AutoPlace, you will need to go through the instructions shown in chat to set it up.
 
 1. You will need to mark "target" blocks which will be targeted when building. If you are building new blocks, these will be used as "construction pillars" and blocks be placed against them. If `.autoplace use true` then these are the blocks that will be changed by a tool. The `.autoplace whitelist <0/1>` setting has an effect here.
