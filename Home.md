@@ -27,6 +27,8 @@ Misc - various utility modules
 ### Uncategorized
 * [Macros](./Macros)
 
+Commands: save, help, search, history, loaded, online, respawn
+
 
 ### Combat
 * [Aimbot](./Aimbot)
