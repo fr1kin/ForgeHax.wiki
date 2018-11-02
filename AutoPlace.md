@@ -10,9 +10,9 @@ _You may find [Schematica](https://minecraft.curseforge.com/projects/schematica)
 
      `sides list` - List all the current added sides
 
-     `sides add [side]` - Add side to the list
+     `sides add <north|east|south|west|up|down|all>` - Add side to the list
 
-     `sides remove [side]` - Remove side from the list
+     `sides remove <north|east|south|west|up|down|all>` - Remove side from the list
 
 There're 6 sides: UP, DOWN, NORTH, SOUTH, EAST, WEST & _ALL_
 
@@ -31,7 +31,9 @@ If no side was specified, the default will be used: `UP`
      `config delete <name>` - Delete a configuration
 
 
-`.autoplace use <0/1>` - Will try to use the selected item on the target blocks instead of placing. E.g. [hoe](https://www.youtube.com/watch?v=QGM1VCNbiPs), flint and steel, shovel etc.
+`.autoplace check-neighbors <0/1>` - Will check the neighboring blocks to try and place a block. Keep disabled if you don't want unexpected behavior or want to use an item (E.g. [hoe](https://www.youtube.com/watch?v=QGM1VCNbiPs), flint and steel, shovel etc) on a block.
+
+`.autoplace silent <0/1>` - Do not change the clients view angles when placing a block. Default: `1`
 
 `.autoplace whitelist <0/1>` - Makes the target list function as an inclusive list. Default: `1`
 
