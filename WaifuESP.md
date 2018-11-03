@@ -4,6 +4,8 @@ Render > **WaifuESP** overlays player models with a waifu image... so kawaii!
 
 `.waifuesp noRenderPlayers <0/1>` - render player models and names? 
 
-1 - Vanilla render
+0 - show regular render and overlay
 
-2 - hides player model and nametag
+1 - hides player model and nametag
+
+![Current waifu image](../../raw/master/src/main/resources/assets/minecraft/textures/forgehax/waifu1.png)
