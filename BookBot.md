@@ -42,6 +42,6 @@ My first book!
 2. `.bookbot file "first_book.txt"`
 3. `.bookbot name "My First Book Ever! #{NUMBER}/1"`
 Because we know there's only 1 tome to be written, so it will become "My First Book Ever! #1/1"
-4. Select Book and Quill in hotbar
+4. Move Book and Quill to hotbar
 5. `.bookbot start` - it should start and finish writing
 6. `.bookbot delete` - since it has finished writing, we can kill this finished task
