@@ -67,6 +67,8 @@ At this point you can save your setup in a config. Disabling the AutoPlace modul
 
 ### Practical Example: Bridge handrail
 
+Video: [AutoPlace bridge builder showcase](https://youtu.be/q5eIWeZafWs)
+
 Let's say you have a very long 3-block-wide bridge plus a horizontal line of stone slabs on each side as handrailing. You could have built the bridge floor with [Scaffold](../Scaffold), but since the stone slabs must be placed on both sides, you'd need to run at least twice. We'll do in one run!
 
 1. Enable AutoPlace, reset it if needed.
