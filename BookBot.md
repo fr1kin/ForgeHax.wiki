@@ -20,7 +20,7 @@ Default path: `%appdata%/.minecraft/forgehax/` (in path of your Minecraft folder
 
 `.bookbot start [page]` - Start writing a book. Optionally, you can tell to skip [number of pages] of the input file
 
-`.bookbot stop` - pauses currently running writing task
+`.bookbot reset` - pauses currently running writing task
 
 `.bookbot resume`
 
