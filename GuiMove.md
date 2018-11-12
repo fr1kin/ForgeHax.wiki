@@ -1,0 +1,3 @@
+Misc > **GuiMove** - allows your character to move around while a menu is open: player inventory, chests...
+
+`.guimove enabled <0/1>`
