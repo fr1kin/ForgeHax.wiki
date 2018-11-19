@@ -183,6 +183,8 @@ Commands: save, help, search, history, loaded, online, respawn
 
 * [ChunkLogger](./ChunkLogger)
 
+* [ClientChunkSize](./ClientChunkSize)
+
 * [ExtraTab](./ExtraTab)
 
 * [FancyChat](./FancyChat)
@@ -190,6 +192,8 @@ Commands: save, help, search, history, loaded, online, respawn
 * [FPS Lock](./FPSLock)
 
 * [GuiMove](./GuiMove)
+
+* [InstantMessage](./InstantMessage)
 
 * [JoinMessage](./JoinMessage)
 
