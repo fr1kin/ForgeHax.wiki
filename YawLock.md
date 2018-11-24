@@ -2,7 +2,7 @@ Player > **YawLock** locks your player's horizontal rotation to a certain degree
 
 `.yawlock enabled <0/1>`
 
-`.yawlock auto <0/1>` - Automatically snap to the nearest rotation your player is facing. (0-360° in 45° steps)
+`.yawlock auto <0/1>` - Automatically snap to the nearest direction your player is facing while YawLock is enabled. (0-360° in 45° steps)
 
 `.yawlock angle <-180.0 - 180.0>` - default angle for `snap` command
 
