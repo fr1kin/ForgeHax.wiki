@@ -2,16 +2,28 @@ Misc > **FancyChat** changes the font type of the messages you send.
 
 `.fancychat enable <0/1>`
 
-`.fancychat font <FULL FONT NAME>` - specify the font that should be used.
+`.fancychat font <Font ID or Name>` - specify the font
 
-There're 4 available fonts: 
+There're 5 available fonts: 
 
-Font | Example
---- | --- 
-n/a | Normal sample text
-`FULL WIDTH` | Ｌｏｏｋ ｈｏｗ ｓｐｅｃｉａｌ Ｉ ａｍ！ １２３
-`CIRCLE` | `ⓄⓞⓞⓄ ⓣⓗⓐⓣ'ⓢ ⓢⓞⓜⓔ ⓕⓐⓝⓒⓨ ⓢⓣⓤⓕⓕ ①②③`
-`(((PARENTHESES)))` | `⒨⒜⒨⒜, ⒤'⒨ ⒟⒭⒰⒩⒦!`
-`SMALL` | `ᵀʰᶦˢ ᶦˢ ᶰᵒᵗ ᵃˢ ᶦᵐᵖᵒʳᵗᵃᶰᵗ ᵃˢ ʸᵒᵘ ᵗʰᶦᶰᵏ 123`
+Font | Type | Example
+---- | ---- | --- 
+n/a | n/a | Normal sample text
+0 | `FULL_WIDTH` | Ｌｏｏｋ ｈｏｗ ｓｐｅｃｉａｌ Ｉ ａｍ！ １２３
+1 | `CIRCLE` | `ⓄⓞⓞⓄ ⓣⓗⓐⓣ'ⓢ ⓢⓞⓜⓔ ⓕⓐⓝⓒⓨ ⓢⓣⓤⓕⓕ ①②③`
+2 | `PARENTHESES` | `⒨⒜⒨⒜, ⒤'⒨ ⒟⒭⒰⒩⒦!`
+3 | `SMALL` | `ᵀʰᶦˢ ᶦˢ ᶰᵒᵗ ᵃˢ ᶦᵐᵖᵒʳᵗᵃᶰᵗ ᵃˢ ʸᵒᵘ ᵗʰᶦᶰᵏ 123`
+4 | `LEET` | `i'm 3lite h4ck3r, i will h4kk 3v3ryb0dy`
 
-**!** Don't forget double-quotes around options containing spaces
+### Advanced options:
+`.fancychat prefix <prefixes RegExp>` - define command prefixes using RegExp. If a message start with this, it will be regarded as a command
+
+`.fancychat command0Arg <commands RegExp>` - commands where everything is chat text (e.g. `/reply` doesn't require a recipient name)
+
+`.fancychat command1Arg <commands RegExp>` - commands where the first argument will be left untouched (e.g. /tpa FriendName)
+
+Quick RegExp rules:
+
+1. There're some special characters like `|` and `-` etc. Only use alphabet letters if you have no idea!
+
+2. You can add a command separated by `|` - e.g. `pm|tell|msg|home|tpa|whisper`
