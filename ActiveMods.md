@@ -4,7 +4,7 @@ _Hidden_ Render > **ActiveMod** shows enabled mods list and misc information.
 
 `.activemods showlag <0/1>` - shows lag time since last tick (default: `1`)
 
-`.activemods factor <1-100>` - split up collected tick rate data (default: `25`)
+`.activemods factor <1-100>` - split up collected tick rate data (default: `25`). Data is collected for the past 100 ticks. Reducing the value will show more averaged data points; to only show one average over 100 ticks, use `100`.
 
 `.activemods sorting <alphabetical/length>` - sorting mode for enabled mod list (default: `0` for alphabetical)
 
