@@ -55,9 +55,9 @@ The first time you enable AutoPlace, you will need to go through the instruction
 
 1. You will need to mark "target" blocks which will be targeted when building. If you are building new blocks, these will be used as "construction pillars" and blocks be placed against them. If `.autoplace check-neighbors true` then these are the blocks that will be changed by a tool. The `.autoplace whitelist <0/1>` setting has an effect here.
 
-2. You select/deselect blocks by Left-clicking them. When finished, press the Mouse Wheel down (aka Middle Mouse Button) to proceed.
+2. Select/deselect blocks by Left-clicking them. When finished, press the Mouse Wheel down (aka Middle Mouse Button) to proceed.
 
-3. Now you will need to select which tool/block in your hotbar to use. Select a slot and then Left-click it to confirm.
+3. Now select which tool/block in your hotbar to use. Select a slot and then Left-click it to confirm.
 
 4. Basic setup done! You may now change the sides, otherwise it will default to `UP`
 
