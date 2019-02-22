@@ -125,7 +125,7 @@ Commands: save, help, search, history, loaded, online, respawn
 
 ### Render
 
-* [ActiveMods](ActiveMods) (hidden)
+* [ActiveMods](ActiveMods) (hidden, mod list & TPS)
 
 * [AntiBats](AntiBats)
 
