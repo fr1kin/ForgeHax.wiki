@@ -125,11 +125,13 @@ Commands: save, help, search, history, loaded, online, respawn
 
 ### Render
 
-* [ActiveMods](./ActiveMods) (hidden)
+* [ActiveMods](ActiveMods) (hidden)
 
-* [AntiBats](./AntiBats)
+* [AntiBats](AntiBats)
 
-* [AntiPotionEffects](./AntiPotionEffects)
+* [AntiPotionEffects](AntiPotionEffects)
+
+* [BlockHighlightMod](BlockHighlightMod)
 
 * [Chams](./Chams)
 
