@@ -2,7 +2,7 @@ Misc > **FancyChat** changes the font type of the messages you send.
 
 `.fancychat enable <0/1>`
 
-`.fancychat font <Font ID or Name>` - specify the font
+`.fancychat font <Font ID or Name>` - specify the font (default: `FULL_WIDTH`)
 
 There're 5 available fonts: 
 
@@ -16,11 +16,11 @@ n/a | n/a | Normal sample text
 4 | `LEET` | `i'm 3lite h4ck3r, i will h4kk 3v3ryb0dy`
 
 ### Advanced options:
-`.fancychat prefix <prefixes RegExp>` - define command prefixes using RegExp. If a message start with this, it will be regarded as a command
+`.fancychat prefix <prefixes RegExp>` - define command prefixes using RegExp. If a message start with this, it will be regarded as a command (default: `/|//|\\!`)
 
-`.fancychat command0Arg <commands RegExp>` - commands where everything is chat text (e.g. `/reply` doesn't require a recipient name)
+`.fancychat command0Arg <commands RegExp>` - commands where everything is chat text (e.g. `/reply` doesn't require a recipient name). (default: `r|reply`)
 
-`.fancychat command1Arg <commands RegExp>` - commands where the first argument will be left untouched (e.g. /tpa FriendName)
+`.fancychat command1Arg <commands RegExp>` - commands where the first argument will be left untouched (e.g. /tpa FriendName). (default: `pm|tell|msg|message|w|whisper|nick|mail`)
 
 Quick RegExp rules:
 
