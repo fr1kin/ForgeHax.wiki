@@ -1,4 +1,4 @@
-Render > **BlockHighlight** enhances the bounding box around a targeted block, making it thicker and more visible by default.
+Render > **BlockHighlight** draws an additional bounding box around a targeted block, making it thicker and more visible by default.
 
 `.blockhighlight enabled <0/1>`
 
