@@ -2,7 +2,12 @@ Render > **BlockHighlight** enhances the bounding box around a targeted block, m
 
 `.blockhighlight enabled <0/1>`
 
-`.blockhighlight alpha <0-255>`
+`.blockhighlight alpha <0-255>` - opacity (default: `255`)
 
-`.blockhighlight alpha <0-255>`
+`.blockhighlight red <0-255>`
 
+`.blockhighlight green <0-255>`
+
+`.blockhighlight blue <0-255>`
+
+`.blockhighlight width <num>` - line width (default: `5.0`)
