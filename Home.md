@@ -203,6 +203,8 @@ Commands: save, help, search, history, loaded, online, respawn, clip, vclip, for
 
 * [MapMod](./MapMod)
 
+* [NoSoundLag](./NoSoundLag)
+
 * [PacketLogger](./PacketLogger)
 
 * [PayloadLogger](./PayloadLogger)
