@@ -1,0 +1,1 @@
+Fix for the Sound Packet lag exploit.Does not prevent the ping rise.
