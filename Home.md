@@ -11,6 +11,9 @@ Render is complete except for Markers
 
 ***
 
+[Change the `.` command prefix](https://github.com/fr1kin/ForgeHax/issues/41#issuecomment-448051518)
+
+***
 
 There're 5 categories for modules:
 
