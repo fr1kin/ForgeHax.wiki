@@ -170,6 +170,8 @@ Commands: save, help, search, history, loaded, online, respawn, clip, vclip, for
 
 * [FullBright](./FullBright)
 
+* [ManualEntityDelete](./ManualEntityDelete)
+
 * [NoWeather](./NoWeather)
 
 * [Xray](./Xray)
@@ -179,6 +181,8 @@ Commands: save, help, search, history, loaded, online, respawn, clip, vclip, for
 * [AutoReconnect](./AutoReconnect)
 
 * [AutoReply](./AutoReply)
+
+* [BaritoneCompatibility](./BaritoneCompatibility)
 
 * [BoatFly](./BoatFly)
 
