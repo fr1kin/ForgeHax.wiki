@@ -4,7 +4,9 @@ Misc > **FPSLock** gives you more options to set an FPS limit, unlike Vanilla.
 
 `.fpslock menu-fps <num>` - FPS when the GUI is opened. Set to `0` to disable.
 
-`.fpslock no-focus-fps <num>` - FPS when the game window doesn't have focus. Default: `1`, `0` to disable. 
+`.fpslock no-focus-fps <num>` - FPS when the game window doesn't have focus. Default: `3`, `0` to disable.
+
+`.fpslock default-fps <num>` - Default FPS when FPSLock is disabled.
 
 It is recommended you turn off VSync in options and use the FPS Limit option when possible.
 ***
