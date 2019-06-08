@@ -6,4 +6,4 @@ Player > **AutoRespawn** autorespawns when you die.
 
 Delay is only needed for JourneyMap to create a death waypoint.
 
-Also show your death coordinate and time.
+Also shows your death coordinate and time.
