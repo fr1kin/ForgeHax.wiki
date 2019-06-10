@@ -212,7 +212,7 @@ Commands: save, help, search, history, loaded, online, respawn, clip, vclip, for
 
 * [MapMod](./MapMod)
 
-* [MatrixNotifications](./MatrixNotifications]
+* [MatrixNotifications](./MatrixNotifications)
 
 * [NoSoundLag](./NoSoundLag)
 
