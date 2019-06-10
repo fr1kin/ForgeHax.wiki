@@ -118,6 +118,8 @@ Commands: save, help, search, history, loaded, online, respawn, clip, vclip, for
 
 * [PortalGui](./PortalGui)
 
+* [RiderDesync](./RiderDesync)
+
 * [Scaffold](./Scaffold)
 
 * [SafeWalk](./SafeWalk)
@@ -209,6 +211,8 @@ Commands: save, help, search, history, loaded, online, respawn, clip, vclip, for
 * [MapDownloader](./MapDownloader)
 
 * [MapMod](./MapMod)
+
+* [MatrixNotifications](./MatrixNotifications]
 
 * [NoSoundLag](./NoSoundLag)
 
