@@ -1,14 +1,16 @@
 Misc > **FPSLock** gives you more options to set an FPS limit, unlike Vanilla.
 
+`.fpslock default-fps <num>` - Default FPS when FPSLock is disabled.
+
 `.fpslock fps <num>` - FPS limit to set when the world is loaded. Set to `0` to disable.
 
 `.fpslock menu-fps <num>` - FPS when the GUI is opened. Set to `0` to disable.
 
 `.fpslock no-focus-fps <num>` - FPS when the game window doesn't have focus. Default: `3`, `0` to disable.
 
-`.fpslock default-fps <num>` - Default FPS when FPSLock is disabled.
+**Replaces in-game options completely with `default-fps` setting.**
 
-It is recommended you turn off VSync in options and use the FPS Limit option when possible.
+It is recommended you turn off VSync in options.
 ***
 Usually you will see people (or even yourself _!_ ) running Minecraft at 200+ FPS. This game simply doesn't need it. By setting an FPS limit you can make your PC run quieter, cooler or run many clients side-by-side. For example AFK fishing! Because you don't need high FPS when you're not even playing the game yourself ;)
 
