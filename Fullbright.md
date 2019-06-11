@@ -3,3 +3,5 @@ World > **Fullbright** is the good old Xray full-brightness mode. Lights up ever
 `.fullbright enabled <0/1>`
 
 `.fullbright gamma <0.1-16>` - default gamma to revert to when the mod is disabled (`16` = fullbright setting)
+
+Replaces in-game setting completely with `gamma` option.
