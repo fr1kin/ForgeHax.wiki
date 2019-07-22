@@ -12,7 +12,7 @@ Misc > **Chatbot** is a chat spam bot.
 
        `export <filename.json/.txt>` - export spam list to file (for sharing etc)
 
-       `remove <name>`
+       `remove <name>` - deletes a list. There's still a message in queue, see SpammerService
 
        `add <name>` - create a new empty spam list
 
@@ -47,8 +47,8 @@ Directory `.minecraft/forgehax/`
 `.chatbot spam export mytest mytest-spammer.txt`
 
 ### Configuring SpamService
-SpamService is the part that is actually responsible for sending messages.
+SpamService is the part that is actually responsible for sending out messages.
 
-`.spamservice delay <5000>` - minimum delay between each message in ms
+`.spamservice delay <5000>` - minimum delay between sent messages in ms
 
 `.spamservice reset` - reset current queue list and countdown. Useful when you disabled Chatbot for a while, before re-enabling it
