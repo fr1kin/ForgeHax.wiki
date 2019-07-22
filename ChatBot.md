@@ -1,6 +1,6 @@
 Misc > **Chatbot** is a chat spam bot.
 
-`.chatbot enabled <0/1>`
+`.chatbot enabled <0/1>` - when enabled accept and queue messages to SpamService
 
 `.chatbot max_input_length <0-256>` - Maximum chat input length allowed (Default: `16`)
 
@@ -51,4 +51,4 @@ SpamService is the part that is actually responsible for sending out messages.
 
 `.spamservice delay <5000>` - minimum delay between sent messages in ms
 
-`.spamservice reset` - reset current queue list and countdown. Useful when you disabled Chatbot for a while, before re-enabling it
+`.spamservice reset` - reset current queue list and countdown. Useful when you disable/re-enable Chatbot.
