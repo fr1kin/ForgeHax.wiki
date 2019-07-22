@@ -45,3 +45,10 @@ Directory `.minecraft/forgehax/`
 `.txt` files contain only messages, one per line
 
 `.chatbot spam export mytest mytest-spammer.txt`
+
+### Configuring SpamService
+SpamService is the part that is actually responsible for sending messages.
+
+`.spamservice delay <5000>` - minimum delay between each message in ms
+
+`.spamservice reset` - reset current queue list and countdown. Useful when you disabled Chatbot for a while, before re-enabling it
