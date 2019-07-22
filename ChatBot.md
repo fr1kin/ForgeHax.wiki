@@ -40,7 +40,7 @@ To edit a spam list's settings: `.chatbot spam add mytest [settings]` e.g.: `.ch
 ### Import/Export
 Directory `.minecraft/forgehax/`
 
-`.json` files contain the complete spam list and options
+`.json` ~~files contain the complete spam list and options~~
 
 `.txt` files contain only messages, one per line
 
