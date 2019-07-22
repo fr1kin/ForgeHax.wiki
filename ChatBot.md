@@ -12,7 +12,7 @@ Misc > **Chatbot** is a chat spam bot.
 
        `export <filename.json/.txt>` - export spam list to file (for sharing etc)
 
-       `remove <name>` - deletes a list. There's still a message in queue, see SpammerService
+       `remove <name>` - deletes a list. There's still a msg in queue, see SpamService
 
        `add <name>` - create a new empty spam list
 
