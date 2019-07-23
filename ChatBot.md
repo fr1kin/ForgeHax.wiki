@@ -4,6 +4,8 @@ Misc > **Chatbot** is a chat spam bot.
 
 `.chatbot max_input_length <0-256>` - Maximum chat input length allowed (Default: `16`)
 
+`.chatbot resetSequential <0/1>` - [\(Upcoming\)](/fr1kin/ForgeHax/pull/98) for sequential spam lists, restart from first line when Chatbot or entry is toggled? Otherwise continue where it left off. (Default: `false`)
+
 `.chatbot spam ...`
 
        `import <filename.json/.txt>` - import a txt or json file
