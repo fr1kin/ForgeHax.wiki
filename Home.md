@@ -30,7 +30,7 @@ Misc - various utility modules
 ### Uncategorized
 * [Macros](./Macros)
 
-Commands: save, help, search, history, loaded, online, respawn, clip, vclip, forward
+* [Miscellaneous commands](Commands)
 
 
 ### Combat
