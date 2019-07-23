@@ -8,6 +8,8 @@ Player > **AutoEat** does what it says.
 
 `.autoeat fail-safe-multiplier <ticks>` - Will attempt to eat again after `ticks * multiplier` has elapsed. Set to 0 to disable. (Default: `10`)
 
+Has [BaritoneCompatibility](BaritoneCompatibility) integration (needs to be enabled) to pause/resume Baritone when player needs to eat (uses the `on-string` and `off-string`)
+
 | ID | Type       | Description                  |
 |----|------------|------------------------------|
 | 0  | POINTS     | How many points restored     |
