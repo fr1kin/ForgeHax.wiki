@@ -30,7 +30,7 @@ Misc - various utility modules
 ### Uncategorized
 * [Macros](./Macros)
 
-* [Miscellaneous commands](Commands)
+* [Miscellaneous commands](Commands) - `.respawn/.clip/.say` etc.
 
 
 ### Combat
