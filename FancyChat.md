@@ -4,7 +4,7 @@ Misc > **FancyChat** changes the font type of the messages you send.
 
 `.fancychat font <Font ID or Name>` - specify the font (default: `FULL_WIDTH`)
 
-There're 6 available fonts: 
+There're 7 available fonts: 
 
 Font | Type | Example
 ---- | ---- | --- 
@@ -14,8 +14,8 @@ n/a | n/a | Normal sample text
 2 | `PARENTHESES` | `⒨⒜⒨⒜, ⒤'⒨ ⒟⒭⒰⒩⒦!`
 3 | `SMALL` | `ᵀʰᶦˢ ᶦˢ ᶰᵒᵗ ᵃˢ ᶦᵐᵖᵒʳᵗᵃᶰᵗ ᵃˢ ʸᵒᵘ ᵗʰᶦᶰᵏ 123`
 4 | `LEET` | `i'm 3lite h4ck3r, i will h4kk 3v3ryb0dy`
-5 | `WAVE` | `TRue MemE TexT`
-5 | `RANDOMCASE` | `truE MEmE tExT`
+6 | `WAVE` | `TRue MemE TexT`
+7 | `RANDOMCASE` | `truE MEmE tExT`
 
 ### Advanced options:
 `.fancychat prefix <prefixes RegExp>` - define command prefixes using RegExp. If a message start with this, it will be regarded as a command (default: `/|//|\\!` - will trigger on `/` `//` `!`). To add Baritone to the mix: `/|//|\\!|#`
