@@ -4,7 +4,7 @@ Misc > **FancyChat** changes the font type of the messages you send.
 
 `.fancychat font <Font ID or Name>` - specify the font (default: `FULL_WIDTH`)
 
-There're 5 available fonts: 
+There're 6 available fonts: 
 
 Font | Type | Example
 ---- | ---- | --- 
