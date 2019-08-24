@@ -2,7 +2,7 @@ Render > **ShulkerViewer** allows you to inspect contents of shulkers while in y
 
 Default key: `LEFT SHIFT` - can be changed in Minecraft Controls
 
-`.shulkerviewer enabed <0/1>`
+`.shulkerviewer enabled <0/1>`
 
 `.shulkerviewer help-text <0/1>` - shows help text in the bottom of your screen (default: `1`)
 
