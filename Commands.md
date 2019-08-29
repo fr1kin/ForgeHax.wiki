@@ -36,3 +36,5 @@ This is a list of commands that are not part of any mods.
 `.say [-l|--local] <text>` - send text via local chat so other mods can pick it up as command (useful for [Chatbot](Chatbot), binds)
 
 `.clear` - clears chat
+
+`.clear [-a|-all]` - also clears sent messages history
