@@ -33,6 +33,6 @@ This is a list of commands that are not part of any mods.
 
 `.say [-f|--fake] <text>` - sends a message that will not be interpreted as command by server
 
-`.say [-l|--local] <text>` - send text via local chat so other mods can pick it up as command (useful for [Chatbot], binds)
+`.say [-l|--local] <text>` - send text via local chat so other mods can pick it up as command (useful for [Chatbot](Chatbot), binds)
 
 `.clear` - clears chat
