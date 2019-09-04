@@ -4,7 +4,7 @@ Misc > **Chatbot** is a chat spam bot.
 
 `.chatbot max_input_length <0-256>` - Maximum chat input length allowed (Default: `16`)
 
-`.chatbot resetSequential <0/1>` - [\(Upcoming\)](/fr1kin/ForgeHax/pull/98) for sequential spam lists, restart from first line when Chatbot or entry is toggled? Otherwise continue where it left off. (Default: `false`)
+`.chatbot resetSequential <0/1>` - for sequential spam lists, restart from first line when Chatbot or entry is toggled? Otherwise continue where it left off. (Default: `false`) [\(Example\)](/fr1kin/ForgeHax/pull/98)
 
 `.chatbot spam ...`
 
@@ -53,4 +53,4 @@ SpamService is the part that is actually responsible for sending out messages.
 
 `.spamservice delay <5000>` - minimum delay between sent messages in ms
 
-`.spamservice reset` - reset current queue list and countdown. Useful when you disable/re-enable Chatbot.
+`.spamservice reset` - reset current queue list and countdown. Useful when you disable/re-enable Chatbot. (Note: `.chatbot resetSequential true` does this automatically now.
