@@ -110,6 +110,8 @@ Misc - various utility modules
 
 * [NoFall](./NoFall)
 
+* [NoRender](NoRender)
+
 * [NoRotate](./NoRotate)
 
 * [NoSlowDown](./NoSlowDown)
@@ -125,6 +127,8 @@ Misc - various utility modules
 * [SafeWalk](./SafeWalk)
 
 * [Step](./Step)
+
+* [VanillaFly](VanillaFly)
 
 * [YawLock](./YawLock)
 
@@ -195,6 +199,8 @@ Misc - various utility modules
 * [ChunkLogger](./ChunkLogger)
 
 * [ClientChunkSize](./ClientChunkSize)
+
+* [CoordsFinder](CoordsFinder)
 
 * [ExtraTab](./ExtraTab)
 
