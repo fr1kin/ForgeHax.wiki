@@ -158,6 +158,8 @@ Misc - various utility modules
 
 * [NoSkylightUpdates](./NoSkylightUpdates)
 
+* [SchematicHelper](SchematicHelper)
+
 * [ShulkerViewer](./ShulkerViewer)
 
 * [SpawnerESP](./SpawnerESP)
