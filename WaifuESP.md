@@ -8,4 +8,5 @@ Render > **WaifuESP** overlays player models with a waifu image... so kawaii!
 
 1 - hides player model and nametag
 
-![Current waifu image](../raw/master/src/main/resources/assets/minecraft/textures/forgehax/waifu1.png)
+Current Waifu image:
+![Anime character with Blue/Purple hair, short skirt and headphones looking as if there's a thousand bees approaching her, aroused.](https://raw.githubusercontent.com/forgehax/assets/master/img/waifu_v01.png)
