@@ -52,6 +52,8 @@ Misc - various utility modules
 
 * [AntiHeldItemChange](./AntiHeldItemChange)
 
+* [AntiHunger](AntiHunger)
+
 * [AntiHurtcam](./AntiHurtcam)
 
 * [AntiLevitation](./AntiLevitation)
@@ -144,6 +146,8 @@ Misc - various utility modules
 
 * [Chams](./Chams)
 
+* [ChunkBorder](ChunkBorder)
+
 * [Compass](./Compass)
 
 * [ESP](./ESP)
@@ -157,6 +161,8 @@ Misc - various utility modules
 * [NoCaveCulling](./NoCaveCulling)
 
 * [NoSkylightUpdates](./NoSkylightUpdates)
+
+* [RegionBorder](RegionBorder)
 
 * [SchematicHelper](SchematicHelper)
 
@@ -186,11 +192,15 @@ Misc - various utility modules
 
 ### Misc
 
+* [AntiBookKick](AntiBookKick)
+
 * [AutoReconnect](./AutoReconnect)
 
 * [AutoReply](./AutoReply)
 
 * [BaritoneCompatibility](./BaritoneCompatibility)
+
+* [BreadCrumbs](BreadCrumbs)
 
 * [BoatFly](./BoatFly)
 
@@ -203,6 +213,8 @@ Misc - various utility modules
 * [ClientChunkSize](./ClientChunkSize)
 
 * [CoordsFinder](CoordsFinder)
+
+* [CoordsHUD](CoordsHUD)
 
 * [ExtraTab](./ExtraTab)
 
