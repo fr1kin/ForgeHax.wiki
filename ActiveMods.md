@@ -10,4 +10,4 @@ _Hidden_ Render > **ActiveMod** shows enabled mods list and misc information.
 
 `.activemods debug <0/1>` - disables debug text on mods that have it (default: `0`)
 
-`.activemods alignment/x-offset/y-offset` - [positional options...](Options-for-HUD-mods)
+`.activemods alignment/x-offset/y-offset/scale` - [positional options...](Options-for-HUD-mods)
