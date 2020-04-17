@@ -1,5 +1,7 @@
 If you were linked here then the mod supports these options:
 
+`.<modname> scale <num>` - size factor; recommended: 1, 0.75, 0.5, 0.25 (default: `1.0`)
+
 `.<modname> alignment <0..8>` - alignment position (default: `0` = TOPLEFT)
 
 `.<modname> x-offset <num>` - offset the text on X-axis with respect to set alignment (default: `0`)
