@@ -10,9 +10,9 @@ Render > **Tracers** draws lines/arrows towards entities.
 
 `.tracers hostile <0/1>` - draw for hostile mobs (RED)
 
-`.tracers drawLines <0/1>` - draw lines towards entities
+`.tracers mode <0/1/2>` - draw mode: `0=Arrows`, `1=Lines`, `2=Both`. Default: `ARROWS`
 
-`.tracers drawArrows <0/1>` - draw arrows at screen border pointing to entities
+`.tracers alpha <0-255>` - transparency for arrows/lines. 0 = 100% transparent, 255 = 100% opaque. Default: `255`
 
-`.tracers opacity <0.0 - 1.0>` - opacity for arrows/lines. 0 = 100% transparent, 0.5 = 50% transparent etc.
+`.tracers antialias <0/1>` - makes lines and triangles more smooth, but may hurt performance (default: `true`)
 
