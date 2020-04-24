@@ -30,7 +30,7 @@ E.g. to make the Discord invite filter only trigger on public messages of 2b2t (
 
 ### Regular expressions
 
-* `(?i)>? *(bye|later|good ?(bye|morning|day|evening|afternoon|night)|howdy|hey|farewell|hello|hi|see y(a|ou) (later|next time)|greetings|catcha y(a|ou) later|welcome|good to see (y|ou)|later)(, )`
+* `(?i)>? *(bye|later|good ?(bye|morning|day|evening|afternoon|night)|howdy|hey|farewell|hello|hi|see y(a|ou) (later|next time)|greetings|catcha y(a|ou) later|welcome|good to see y(a|ou))(, )`
    * Filters all welcome messages. If you want it to only trigger on green text welcome messages, remove `?` after `>?` at the beginning
 
 * `(?i)>? *I just [a-z]+ \d+ [a-z].*?(!|\.)$`
