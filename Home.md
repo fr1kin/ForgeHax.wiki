@@ -208,6 +208,8 @@ Misc - various utility modules
 
 * [ChatBot](./ChatBot)
 
+* [ChatFilter](ChatFilter)
+
 * [ChunkLogger](./ChunkLogger)
 
 * [ClientChunkSize](./ClientChunkSize)
