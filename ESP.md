@@ -8,10 +8,9 @@ Render > **ESP** is an addition to the HUD that reveals extra information about 
 
 `.esp friendly <0/1/2/3>` - Neutral and friendly are the same. E.g. Pigman is considered a *friendly* mob.
 
-0 - Disabled
+#### Draw options:
 
-1 - Name - shows names in fancy font
-
-2 - Simple - names and health bars
-
-3 - Advanced - full: names, health, equipment
+- 0 - Disabled
+- 1 - Name - shows names in fancy font
+- 2 - Simple - names and health bars
+- 3 - Advanced - full: names, health, equipment
