@@ -8,4 +8,4 @@ Player > **SafeWalk** prevents you from falling off blocks.
 
 WIP: Needs proper description.
 
-**Note**: Does not work when Step module is enabled
+**Note**: Works in combination with Step. SafeWalk will prevent moving off blocks when the height is greater than Step's height.
