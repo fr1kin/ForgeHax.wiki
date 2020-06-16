@@ -47,8 +47,6 @@
 
 * [AutoPlace](./AutoPlace)
 
-* [AutoProjectile](./AutoProjectile)
-
 * [AutoRespawn](./AutoRespawn)
 
 * [AutoSprint](./AutoSprint)
