@@ -2,6 +2,6 @@ World > **Xray** is somewhat similar to oldschool XRay's Cave Finder. It turns a
 
 `.xray enabled <0/1>`
 
-`.xray opacity <0-255>` - opacity of world blocks.
+`.xray opacity <0-255>` - opacity of world blocks. Default `150`
 
 255 - opaque (normal), 0 - fully transparent (all blocks invisible)
