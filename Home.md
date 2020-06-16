@@ -78,8 +78,6 @@ Misc - various utility modules
 
 * [AutoPlace](./AutoPlace)
 
-* [AutoProjectile](./AutoProjectile)
-
 * [AutoRespawn](./AutoRespawn)
 
 * [AutoSprint](./AutoSprint)
