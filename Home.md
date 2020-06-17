@@ -2,6 +2,7 @@ Welcome to the ForgeHax wiki!
 
 ForgeHax is a free, open-sourced cheat client that runs as a Forge mod. It features 69+ modules that you can toggle and tweak as you like.
 
+Having issues? [Read the FAQ](https://github.com/fr1kin/ForgeHax/wiki/FAQ) before opening a new Issue.
 
 ***
 
@@ -15,17 +16,13 @@ Render is complete except for Markers
 
 ***
 
-There're 5 categories for modules:
+There are 5 categories for modules:
 
-Combat - cheat modules for PvP
-
-Player - modules for your in-game avatar, controls etc.
-
-Render - cheat and utility for things drawn on screen
-
-World - world-related
-
-Misc - various utility modules
+- **Combat** - cheat modules for PvP
+- **Player** - modules for your in-game avatar, controls etc.
+- **Render** - cheat and utility for things drawn on screen
+- **World** - world-related
+- **Misc** - various utility modules
 
 ### Uncategorized
 * [Macros](./Macros)
