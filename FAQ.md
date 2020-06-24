@@ -7,6 +7,7 @@
 
 - You use commands by typing `.` chat.
 - Example: `.help` in chat will print a list of all mods in ForgeHax.
+- If other mods already use the `.` prefix, [change it to something else](https://github.com/fr1kin/ForgeHax/issues/41#issuecomment-448051518).
 
 #### Q: How do I enter an argument that contains spaces?
 
@@ -32,23 +33,6 @@
 - After the command add `-?` or `--help`. Almost every command should have help text for its options by default.
 - Example: `.step -?` or `.step --help` or `.step enabled -?` etc
 
-#### Q: How do I use the Markers mod?
+#### Q: How do I open the GUI?
 
-- `.markers options add stone` Will add stone and all its variants to the block list
-- `.markers options add 1 -i` Will add stone by its block ID
-- `.markers options add stone -r 255 -g 0 -b 0` Will add stone and give it the color red.
-- `.markers options add stone -m 1` Will add stone with the meta variant of 1 (Granite)
-- `.markers options add shulker --regex` Will add any block that contains the word "shulker" in its name
-- `.markers options remove stone` Will remove stone from Markers
-
-#### Q: How do I use the SpamBot mod?
-
-- `.chatbot spam add test` Will add a new entry called "test"
-- `.chatbot spam add test "Test text"` Will append "Test text" to the test entry message list.
-- `.chatbot spam add test --type SEQUENTIAL` Will set the spam type to sequential. (Use `.spambot add -?` to see acceptable arguments)
-- `.chatbot spam add test --keyword !test` Will set the trigger keyword to "!test"
-- `.chatbot spam add test --trigger REPLY` Will set the trigger mode to "REPLY" (Use `.spambot add -?` to see acceptable arguments)
-- `.chatbot spam add test --enabled true` Will enable the spam entry 
-- `.chatbot spam import test import_test.txt` Will import messages from the file "import_test.txt" inside `.minecraft/forgehax`
-- `.chatbot spam export test export_test.txt` Will export messages from the entry into a text file under `.minecraft/forgehax`.
-- `.chatbot spam remove test` Will remove the test entry and all its contents
+- The default key is Right Shift (configurable in game settings). Note that GUI is currently missing from FH for 1.15
