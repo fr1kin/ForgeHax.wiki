@@ -39,6 +39,18 @@ Then you can add messages to this list with: `.chatbot spam add mytest "Test tex
 
 To edit a spam list's settings: `.chatbot spam add mytest [settings]` e.g.: `.chatbot spam add mytest --delay 10000`
 
+### Example usage
+
+- `.chatbot spam add test` Will add a new entry called "test"
+- `.chatbot spam add test "Test text"` Will append "Test text" to the test entry message list.
+- `.chatbot spam add test --type SEQUENTIAL` Will set the spam type to sequential. (Use `.spambot add -?` to see acceptable arguments)
+- `.chatbot spam add test --keyword !test` Will set the trigger keyword to "!test"
+- `.chatbot spam add test --trigger REPLY` Will set the trigger mode to "REPLY" (Use `.spambot add -?` to see acceptable arguments)
+- `.chatbot spam add test --enabled true` Will enable the spam entry 
+- `.chatbot spam import test import_test.txt` Will import messages from the file "import_test.txt" inside `.minecraft/forgehax`
+- `.chatbot spam export test export_test.txt` Will export messages from the entry into a text file under `.minecraft/forgehax`.
+- `.chatbot spam remove test` Will remove the test entry and all its contents
+
 ### Import/Export
 Directory `.minecraft/forgehax/`
 
