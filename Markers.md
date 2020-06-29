@@ -10,7 +10,7 @@ Default list of Markers contains: chests, furnaces, portal blocks, bed, dispense
 
 `.markers options ...` - blocks options. 
 
-       `add <type>` - adds block <type>. Must be a valid (namespaced) type
+       `add <type>` - adds block `<type>`. Must be a valid (namespaced) type
 
        `add <id> --id` - adds block referred to by `<id>`
 
