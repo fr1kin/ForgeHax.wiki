@@ -6,9 +6,7 @@ Having issues? [Read the FAQ](https://github.com/fr1kin/ForgeHax/wiki/FAQ) befor
 
 ***
 
-The wiki needs contributors! Most of the pages are not written yet.
-
-Render is complete except for Markers
+The wiki needs contributors! Many the pages are not written yet.
 
 ***
 
