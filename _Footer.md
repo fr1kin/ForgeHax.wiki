@@ -1,1 +1,1 @@
-penis
+two kiwis on a stick
