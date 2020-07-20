@@ -12,7 +12,7 @@ _Note: You can combine `--name <name> --key <key>`. Currently it'd just delete t
 
 `.macros exec <name>` - manually execute macro by name
 
-`.bindmacro <key> <command string> --name <macro name>` - Bind a string of `commands` to `key`. You better always name your macros. If you want to execute multiple commands: use `;`. If you have the whitespace: enclose in quotes: `"` or `'`
+`.bindmacro <key> <command string> --name <macro name>` - Bind a string of `commands` to `key`. You better always name your macros. For macros with multiple commands: use `;`. With whitespaces: enclose in quotes: `"` or `'`
 
 Commands are always assumed to be Forgehax commands, you don't need the `.` [command prefix](/fr1kin/ForgeHax/issues/41#issuecomment-448051518). If you want to use it for chat or other game mods, look at [say command](Commands)
 
