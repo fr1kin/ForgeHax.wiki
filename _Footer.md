@@ -1,1 +1,1 @@
-two kiwis on a stic
+two small kiwis on a stic
