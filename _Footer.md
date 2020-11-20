@@ -1,1 +1,1 @@
-squid was here :)
+squidlauncer was here :)
