@@ -10,4 +10,4 @@ Map folder: `.minecraft/forgehax/maps/`
 
 `.mapdownloader resolution <128>` resolution of the downloaded image. Default `128`
 
-`.mapdownloader on-recieved <true/false>` download all maps as they are received. Default `false`
+`.mapdownloader on-received <true/false>` download all maps as they are received. Default `false`
