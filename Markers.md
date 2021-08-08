@@ -2,7 +2,7 @@ Render > **Markers** will highlight all blocks in the world that matches your cr
 
 **Warning: this mod is unstable and when combined with other game mods, it will either NOT work (no highlighting) or crash your game**
 
-*Advice: You should use other mods such as [ChestESP](ChestESP), [SpawnerESP](SpawnerESP) to highlight them*
+*Advice: You should use other mods such as [StorageESP](StorageESP), [SpawnerESP](SpawnerESP) to highlight them*
 
 Default list of Markers contains: chests, furnaces, portal blocks, bed, dispenser, dropper, hopper, beacons, mob spawners, shulker boxes.
 
