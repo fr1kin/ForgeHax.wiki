@@ -22,4 +22,4 @@ Commands are always assumed to be Forgehax commands, you don't need the `.` [com
 
 `.bindmacro f7 "say /togglechatmsgs;say /toggledeathmsgs;say /toggleconnectionmsgs" --name togglechats` - 3-in-1
 
-`.bindmacro f8 "say -l '#goto 0,0'" --name gotospawn` - control another mod ([Baritone](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwitkeuSmbL0AhUoCqYKHb7ZBr0QFnoECAgQAQ&url=https%3A%2F%2Fgithub.com%2Fcabaletta%2Fbaritone%2Freleases&usg=AOvVaw2kUwcxjQe53FnRFxtVKWpO)) to go to 0,0. Note the double/single-quote usage
+`.bindmacro f8 "say -l '#goto 0,0'" --name gotospawn` - control another mod ([Baritone](https://github.com/cabaletta/baritone)) to go to 0,0. Note the double/single-quote usage
