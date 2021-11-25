@@ -2,9 +2,11 @@ Welcome to the ForgeHax wiki!
 
 ForgeHax is a free, open-sourced cheat client that runs as a Forge mod. It features 69+ modules that you can toggle and tweak as you like.
 
-**Note: ForgeHax is only Usable at this time in OpenJDK/Java 8 to 11, [learn why.](https://github.com/fr1kin/ForgeHax/issues/392)**
-
 Having issues? [Read the FAQ](https://github.com/fr1kin/ForgeHax/wiki/FAQ) before opening a new Issue.
+
+***
+
+**Note: ForgeHax is only Usable at this time in OpenJDK/Java 8 to 11, [learn why.](https://github.com/fr1kin/ForgeHax/issues/392)**
 
 ***
 
