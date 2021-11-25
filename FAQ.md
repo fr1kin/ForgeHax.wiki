@@ -42,7 +42,7 @@
 
 #### Q: How do I open the GUI?
 
-- The default key is Right Shift (configurable in game settings). Note that GUI is currently missing from FH for 1.15
+- The default key is Right Shift (configurable in-game settings). Note that GUI is currently missing from FH for 1.15
 
 #### Q: Why Only in OpenJDK/Java 8 to 11?
 
