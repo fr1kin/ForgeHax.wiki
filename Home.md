@@ -10,7 +10,7 @@ Having issues? [Read the FAQ](https://github.com/fr1kin/ForgeHax/wiki/FAQ) befor
 
 ***
 
-The wiki needs contributors! Many the pages are not written yet.
+The wiki needs contributors! Many of the pages are not written yet.
 
 ***
 
@@ -20,11 +20,11 @@ The wiki needs contributors! Many the pages are not written yet.
 
 There are 5 categories for modules:
 
-- **Combat** - cheat modules for PvP
-- **Player** - modules for your in-game avatar, controls etc.
-- **Render** - cheat and utility for things drawn on screen
-- **World** - world-related
-- **Misc** - various utility modules
+- **Combat** - Cheat modules for PvP
+- **Player** - Modules for your in-game avatar, controls etc.
+- **Render** - Cheat and utility for things drawn on screen
+- **World** - World-related
+- **Misc** - Various utility modules
 
 ### Uncategorized
 * [Macros](./Macros)
