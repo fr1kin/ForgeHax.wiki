@@ -46,5 +46,6 @@
 
 #### Q: Why Only in OpenJDK/Java 8 to 11?
 
-- If Forgehax is higher than OpenJDK/Java 11 it fails to load in the Forge Mod Loader (FML) and the same happens when it's lower than OpenJDK/Java 8, This is related to an issue called ["Forgehax crashes upon startup in 1.16.5"](https://github.com/fr1kin/ForgeHax/issues/392)/#392.
+- If Forgehax is higher than OpenJDK/Java 11 it fails to load in the Forge Mod Loader (FML) and the same happens when it's lower than OpenJDK/Java 8, 
+This is related to an issue called ["Forgehax crashes upon startup in 1.16.5"](https://github.com/fr1kin/ForgeHax/issues/392)/#392.
 
