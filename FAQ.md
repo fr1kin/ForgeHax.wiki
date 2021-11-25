@@ -1,4 +1,4 @@
-**NOTE: In ForgeHax 3.x, a prefix is no longer required before a command (commands also must be typed in the CLI, not chat). Because of major changes between versions, this wiki maybe outdated and features may be missing, renamed, or implemented differently.**
+**NOTE: In ForgeHax 3.x, a prefix is no longer required before a command (commands also must be typed in the CLI, not chat). Because of major changes between versions, this wiki may be outdated and features may be missing, renamed, or implemented differently.**
 
 ## FAQ
 #### Q: How do I install ForgeHax?
