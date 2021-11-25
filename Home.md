@@ -6,7 +6,7 @@ Having issues? [Read the FAQ](https://github.com/fr1kin/ForgeHax/wiki/FAQ) befor
 
 ***
 
-**Note: ForgeHax is only Usable at this time in OpenJDK/Java 8 to 11, [learn why.](https://github.com/fr1kin/ForgeHax/issues/392)**
+**Note: ForgeHax is only Usable at this time in OpenJDK/Java 8 to 11, [Learn more.](https://github.com/fr1kin/ForgeHax/issues/392)**
 
 ***
 
